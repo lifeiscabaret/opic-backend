@@ -39,6 +39,7 @@ const pickAgent = (u) => {
 // (기존 CORS 코드 ... )
 const DEFAULT_ORIGINS = [
     'https://illustrious-hummingbird-0af3bb.netlify.app',
+    'https://main.d1xbkv2kj69q3l.amplifyapp.com',
     'http://localhost:3000',
 ];
 const allowedOrigins =
